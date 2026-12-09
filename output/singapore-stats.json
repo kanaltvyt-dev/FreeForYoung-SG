@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": 1796783203,
-  "raw_unique": 1516,
-  "resolved": 1445,
-  "geoip_singapore_after_cdn_filter": 5,
-  "tcp_alive": 4,
-  "published": 4,
+  "generated_at_utc": 1796833252,
+  "raw_unique": 1507,
+  "resolved": 1447,
+  "geoip_singapore_after_cdn_filter": 3,
+  "tcp_alive": 2,
+  "published": 2,
   "source_stats": {
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64-SG.txt": "ERROR: HTTP Error 404: Not Found",
-    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 16,
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 7,
     "https://raw.githubusercontent.com/lagzian/SS-Collector/main/mix.txt": "ERROR: HTTP Error 404: Not Found",
     "https://raw.githubusercontent.com/lagzian/SS-Collector/main/reality.txt": "ERROR: HTTP Error 404: Not Found",
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt": 1500,
@@ -15,36 +15,18 @@
   },
   "servers": [
     {
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Tel%40V2rayng_Fast%20%F0%9F%87%BA%F0%9F%87%A6",
-      "ip": "149.88.106.72",
-      "ping_ms": 170.3,
-      "city": "Singapore",
-      "isp": "Datacamp Limited",
-      "org": "Datacamp Limited",
-      "as": "AS212238 Datacamp Limited"
-    },
-    {
       "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%9A%80%40flyv2ray",
       "ip": "149.88.106.72",
-      "ping_ms": 170.3,
+      "ping_ms": 178.1,
       "city": "Singapore",
       "isp": "Datacamp Limited",
       "org": "Datacamp Limited",
       "as": "AS212238 Datacamp Limited"
-    },
-    {
-      "uri": "vless://b69cf773-da16-486e-afce-a45b94f998b3@161.118.227.139:8443?encryption=none&security=tls&sni=senflarelink-node-m3bfbn.pages.dev&type=ws&host=senflarelink-node-m3bfbn.pages.dev&path=%2Fflow%3D#%E6%97%A5%E6%9C%AC+V2CROSS.COM",
-      "ip": "161.118.227.139",
-      "ping_ms": 172.1,
-      "city": "Singapore",
-      "isp": "Oracle Corporation",
-      "org": "Oracle Cloud Infrastructure (ap-singapore-1)",
-      "as": "AS31898 Oracle Corporation"
     },
     {
       "uri": "ss://Y2hhY2hhMjAtaWV0Zjphc2QxMjM0NTY@103.36.91.32:8388#🇸🇬06",
       "ip": "103.36.91.32",
-      "ping_ms": 1222.9,
+      "ping_ms": 184.2,
       "city": "Singapore",
       "isp": "Greywolf Networks Pte. Ltd.",
       "org": "Greywolf Networks Pte. LTD",
