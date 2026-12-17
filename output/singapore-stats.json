@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": 1797516512,
-  "raw_unique": 1516,
-  "resolved": 1449,
+  "generated_at_utc": 1797536332,
+  "raw_unique": 1517,
+  "resolved": 1439,
   "geoip_singapore_after_cdn_filter": 19,
   "tcp_alive": 17,
-  "published": 10,
+  "published": 11,
   "source_stats": {
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64-SG.txt": "ERROR: HTTP Error 404: Not Found",
-    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 16,
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 17,
     "https://raw.githubusercontent.com/lagzian/SS-Collector/main/mix.txt": "ERROR: HTTP Error 404: Not Found",
     "https://raw.githubusercontent.com/lagzian/SS-Collector/main/reality.txt": "ERROR: HTTP Error 404: Not Found",
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt": 1500,
@@ -15,54 +15,72 @@
   },
   "servers": [
     {
-      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.74:19999#🇸🇬",
-      "ip": "149.88.107.74",
-      "ping_ms": 182.1,
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.47:19999#🇸🇬",
+      "ip": "149.88.107.47",
+      "ping_ms": 205.3,
       "city": "Singapore",
       "isp": "Datacamp Limited",
       "org": "Datacamp Limited",
       "as": "AS212238 Datacamp Limited"
-    },
-    {
-      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YjZiYzZjYTVhOGRjODYw@43.160.158.197:18888#🇸🇬12",
-      "ip": "43.160.158.197",
-      "ping_ms": 182.5,
-      "city": "Singapore",
-      "isp": "Shenzhen Tencent Computer Systems Company Limited",
-      "org": "Tencent Cloud Computing (Beijing) Co., Ltd",
-      "as": "AS132203 Tencent Building, Kejizhongyi Avenue"
-    },
-    {
-      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999#🇸🇬",
-      "ip": "149.88.106.74",
-      "ping_ms": 183.8,
-      "city": "Singapore",
-      "isp": "Datacamp Limited",
-      "org": "Datacamp Limited",
-      "as": "AS212238 Datacamp Limited"
-    },
-    {
-      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YjZiYzZjYTVhOGRjODYw@43.160.157.206:18888#🇸🇬06",
-      "ip": "43.160.157.206",
-      "ping_ms": 184.0,
-      "city": "Singapore",
-      "isp": "Shenzhen Tencent Computer Systems Company Limited",
-      "org": "Tencent Cloud Computing (Beijing) Co., Ltd",
-      "as": "AS132203 Tencent Building, Kejizhongyi Avenue"
     },
     {
       "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YjZiYzZjYTVhOGRjODYw@43.160.157.206:18888#🇸🇬15",
       "ip": "43.160.157.206",
-      "ping_ms": 184.1,
+      "ping_ms": 205.4,
       "city": "Singapore",
       "isp": "Shenzhen Tencent Computer Systems Company Limited",
       "org": "Tencent Cloud Computing (Beijing) Co., Ltd",
       "as": "AS132203 Tencent Building, Kejizhongyi Avenue"
     },
     {
-      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YjZiYzZjYTVhOGRjODYw@43.160.158.197:18888#🇸🇬05",
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.74:19999#🇸🇬",
+      "ip": "149.88.107.74",
+      "ping_ms": 205.9,
+      "city": "Singapore",
+      "isp": "Datacamp Limited",
+      "org": "Datacamp Limited",
+      "as": "AS212238 Datacamp Limited"
+    },
+    {
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YjZiYzZjYTVhOGRjODYw@43.160.158.197:18888#13913@proxy_online_net",
       "ip": "43.160.158.197",
-      "ping_ms": 184.2,
+      "ping_ms": 206.6,
+      "city": "Singapore",
+      "isp": "Shenzhen Tencent Computer Systems Company Limited",
+      "org": "Tencent Cloud Computing (Beijing) Co., Ltd",
+      "as": "AS132203 Tencent Building, Kejizhongyi Avenue"
+    },
+    {
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999",
+      "ip": "149.88.106.74",
+      "ping_ms": 206.7,
+      "city": "Singapore",
+      "isp": "Datacamp Limited",
+      "org": "Datacamp Limited",
+      "as": "AS212238 Datacamp Limited"
+    },
+    {
+      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Tel%40V2rayng_Fast%20%F0%9F%87%BA%F0%9F%87%A6",
+      "ip": "149.88.106.72",
+      "ping_ms": 206.9,
+      "city": "Singapore",
+      "isp": "Datacamp Limited",
+      "org": "Datacamp Limited",
+      "as": "AS212238 Datacamp Limited"
+    },
+    {
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YjZiYzZjYTVhOGRjODYw@43.160.158.197:18888#MTMVPN-3018",
+      "ip": "43.160.158.197",
+      "ping_ms": 206.9,
+      "city": "Singapore",
+      "isp": "Shenzhen Tencent Computer Systems Company Limited",
+      "org": "Tencent Cloud Computing (Beijing) Co., Ltd",
+      "as": "AS132203 Tencent Building, Kejizhongyi Avenue"
+    },
+    {
+      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YjZiYzZjYTVhOGRjODYw@43.160.157.206:18888#@bored_vpn",
+      "ip": "43.160.157.206",
+      "ping_ms": 207.5,
       "city": "Singapore",
       "isp": "Shenzhen Tencent Computer Systems Company Limited",
       "org": "Tencent Cloud Computing (Beijing) Co., Ltd",
@@ -71,25 +89,16 @@
     {
       "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%9A%80%40flyv2ray",
       "ip": "149.88.106.72",
-      "ping_ms": 186.2,
+      "ping_ms": 207.6,
       "city": "Singapore",
       "isp": "Datacamp Limited",
       "org": "Datacamp Limited",
       "as": "AS212238 Datacamp Limited"
     },
     {
-      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.47:19999#🇸🇬",
-      "ip": "149.88.107.47",
-      "ping_ms": 186.3,
-      "city": "Singapore",
-      "isp": "Datacamp Limited",
-      "org": "Datacamp Limited",
-      "as": "AS212238 Datacamp Limited"
-    },
-    {
-      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999",
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999#🇸🇬",
       "ip": "149.88.106.74",
-      "ping_ms": 189.1,
+      "ping_ms": 211.0,
       "city": "Singapore",
       "isp": "Datacamp Limited",
       "org": "Datacamp Limited",
@@ -98,7 +107,7 @@
     {
       "uri": "ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206c1VSNk55OFk2UFN2SGhsL0RVeGNvbnd4ZzZWWnlGZHNkZmFWQ3ZFYXRKbz06N2JURWhIZ3BFcktpUmpFMWVnYStINnBjcEpzTkxGQjBDalFzZXVqQUhyQT0@129.150.59.74:14384#@ConfigV2RayNG",
       "ip": "129.150.59.74",
-      "ping_ms": 198.9,
+      "ping_ms": 218.2,
       "city": "Singapore",
       "isp": "Oracle Corporation",
       "org": "Oracle Cloud Infrastructure (ap-singapore-1)",
