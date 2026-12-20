@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": 1797741784,
+  "generated_at_utc": 1797763335,
   "raw_unique": 1520,
   "resolved": 1457,
-  "geoip_singapore_after_cdn_filter": 10,
-  "tcp_alive": 5,
-  "published": 5,
+  "geoip_singapore_after_cdn_filter": 11,
+  "tcp_alive": 6,
+  "published": 6,
   "source_stats": {
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64-SG.txt": "ERROR: HTTP Error 404: Not Found",
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 20,
@@ -15,18 +15,18 @@
   },
   "servers": [
     {
-      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999",
-      "ip": "149.88.106.74",
-      "ping_ms": 195.9,
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.142.9:19999#🇸🇬",
+      "ip": "158.173.142.9",
+      "ping_ms": 206.1,
       "city": "Singapore",
       "isp": "Datacamp Limited",
-      "org": "Datacamp Limited",
+      "org": "VPN Consumer Singapore, Singapore",
       "as": "AS212238 Datacamp Limited"
     },
     {
-      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.47:19999#🇸🇬247288",
-      "ip": "149.88.107.47",
-      "ping_ms": 196.7,
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999",
+      "ip": "149.88.106.74",
+      "ping_ms": 206.8,
       "city": "Singapore",
       "isp": "Datacamp Limited",
       "org": "Datacamp Limited",
@@ -35,16 +35,25 @@
     {
       "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.47:19999#🇸🇬",
       "ip": "149.88.107.47",
-      "ping_ms": 197.9,
+      "ping_ms": 207.9,
       "city": "Singapore",
       "isp": "Datacamp Limited",
       "org": "Datacamp Limited",
       "as": "AS212238 Datacamp Limited"
     },
     {
-      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.142.9:19999#🇸🇬",
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.47:19999#🇸🇬247288",
+      "ip": "149.88.107.47",
+      "ping_ms": 208.9,
+      "city": "Singapore",
+      "isp": "Datacamp Limited",
+      "org": "Datacamp Limited",
+      "as": "AS212238 Datacamp Limited"
+    },
+    {
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.142.9:19999#%E4%B8%B9%E9%BA%A6+V2CROSS.COM",
       "ip": "158.173.142.9",
-      "ping_ms": 198.8,
+      "ping_ms": 208.9,
       "city": "Singapore",
       "isp": "Datacamp Limited",
       "org": "VPN Consumer Singapore, Singapore",
@@ -53,7 +62,7 @@
     {
       "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.74:19999#🇸🇬",
       "ip": "149.88.107.74",
-      "ping_ms": 199.2,
+      "ping_ms": 212.0,
       "city": "Singapore",
       "isp": "Datacamp Limited",
       "org": "Datacamp Limited",
