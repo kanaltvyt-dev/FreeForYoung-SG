@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": 1798193430,
+  "generated_at_utc": 1798220337,
   "raw_unique": 1510,
-  "resolved": 1460,
-  "geoip_singapore_after_cdn_filter": 5,
-  "tcp_alive": 3,
-  "published": 3,
+  "resolved": 1464,
+  "geoip_singapore_after_cdn_filter": 0,
+  "tcp_alive": 0,
+  "published": 0,
   "source_stats": {
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64-SG.txt": "ERROR: HTTP Error 404: Not Found",
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 10,
@@ -13,33 +13,5 @@
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt": 1500,
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt": "ERROR: HTTP Error 404: Not Found"
   },
-  "servers": [
-    {
-      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999",
-      "ip": "149.88.106.74",
-      "ping_ms": 222.6,
-      "city": "Singapore",
-      "isp": "Datacamp Limited",
-      "org": "Datacamp Limited",
-      "as": "AS212238 Datacamp Limited"
-    },
-    {
-      "uri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOeEVEejZRVThIaFV2T1ZQaXB5amV4@18.139.206.83:60626#🇸🇬",
-      "ip": "18.139.206.83",
-      "ping_ms": 227.0,
-      "city": "Singapore",
-      "isp": "Amazon Technologies Inc.",
-      "org": "AWS EC2 (ap-southeast-1)",
-      "as": "AS16509 Amazon.com, Inc."
-    },
-    {
-      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999#🇸🇬",
-      "ip": "149.88.106.74",
-      "ping_ms": 239.1,
-      "city": "Singapore",
-      "isp": "Datacamp Limited",
-      "org": "Datacamp Limited",
-      "as": "AS212238 Datacamp Limited"
-    }
-  ]
+  "servers": []
 }
