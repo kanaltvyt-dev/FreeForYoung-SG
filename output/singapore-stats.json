@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": 1798220337,
-  "raw_unique": 1510,
-  "resolved": 1464,
+  "generated_at_utc": 1798238642,
+  "raw_unique": 326,
+  "resolved": 297,
   "geoip_singapore_after_cdn_filter": 0,
   "tcp_alive": 0,
   "published": 0,
@@ -10,7 +10,7 @@
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 10,
     "https://raw.githubusercontent.com/lagzian/SS-Collector/main/mix.txt": "ERROR: HTTP Error 404: Not Found",
     "https://raw.githubusercontent.com/lagzian/SS-Collector/main/reality.txt": "ERROR: HTTP Error 404: Not Found",
-    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt": 1500,
+    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt": 316,
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt": "ERROR: HTTP Error 404: Not Found"
   },
   "servers": []
