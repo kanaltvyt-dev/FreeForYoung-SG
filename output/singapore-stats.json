@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": 1798836387,
-  "raw_unique": 1508,
-  "resolved": 1475,
+  "generated_at_utc": 1798854851,
+  "raw_unique": 1520,
+  "resolved": 1484,
   "geoip_singapore_after_cdn_filter": 9,
   "tcp_alive": 3,
   "published": 3,
   "source_stats": {
     "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64-SG.txt": "ERROR: HTTP Error 404: Not Found",
-    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 8,
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": 20,
     "https://raw.githubusercontent.com/lagzian/SS-Collector/main/mix.txt": "ERROR: HTTP Error 404: Not Found",
     "https://raw.githubusercontent.com/lagzian/SS-Collector/main/reality.txt": "ERROR: HTTP Error 404: Not Found",
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt": 1500,
@@ -15,18 +15,9 @@
   },
   "servers": [
     {
-      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.142.9:19999#@ghand_sheken",
-      "ip": "158.173.142.9",
-      "ping_ms": 205.8,
-      "city": "Singapore",
-      "isp": "Datacamp Limited",
-      "org": "VPN Consumer Singapore, Singapore",
-      "as": "AS212238 Datacamp Limited"
-    },
-    {
       "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.47:19999#🇸🇬",
       "ip": "149.88.107.47",
-      "ping_ms": 206.2,
+      "ping_ms": 219.2,
       "city": "Singapore",
       "isp": "Datacamp Limited",
       "org": "Datacamp Limited",
@@ -35,7 +26,16 @@
     {
       "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.142.9:19999#🇸🇬",
       "ip": "158.173.142.9",
-      "ping_ms": 206.6,
+      "ping_ms": 219.6,
+      "city": "Singapore",
+      "isp": "Datacamp Limited",
+      "org": "VPN Consumer Singapore, Singapore",
+      "as": "AS212238 Datacamp Limited"
+    },
+    {
+      "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.142.9:19999#@ghand_sheken",
+      "ip": "158.173.142.9",
+      "ping_ms": 219.6,
       "city": "Singapore",
       "isp": "Datacamp Limited",
       "org": "VPN Consumer Singapore, Singapore",
